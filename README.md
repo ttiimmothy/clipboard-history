@@ -12,7 +12,7 @@ swift build -c release
  launchctl load ~/Library/LaunchAgents/com.{username}.clipboard_history.plist
  ```
 
-#### launchctl template
+#### LaunchAgents file template
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -62,4 +62,11 @@ pbcopy
 ;;
 
 esac
+```
+
+### CLI can be used
+
+```bash
+clip history
+clip pick
 ```
